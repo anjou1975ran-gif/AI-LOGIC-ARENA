@@ -2,23 +2,24 @@
 
 Date: 2026-12-05
 
-## Included in the local bootstrap package
+## Published on GitHub main
 
-- Independent repository README and initial folder structure.
+- Independent repository README and six-part folder structure.
 - 30-title candidate question bank.
-- First batch of ten supplied Logic Card image assets.
+- First batch of ten Logic Card image assets.
 - AI LOGIC ARENA key visual.
 - Two public-facing CG educational illustrations.
-- Creator participation guide.
-- SHA-256 asset manifest.
+- Creator participation guide and creator outreach research roster.
+- Publication status, release notes, SHA-256 manifest, and upload guide.
 
-## Published to GitHub in the first text commit series
+## Asset publication verification
 
-- Project README.
-- Candidate question bank.
-- CG education usage notes.
-- Creator participation guide.
-- Publication status and release notes.
+- Ten Logic Card image files: present in `01_CARDS/LOGIC_CARDS_01_10/`.
+- Two CG educational images: present in `03_CG_EDUCATION/`.
+- One project key visual: present in `06_BRAND/`.
+- Total binary image assets listed: 13.
+- GitHub Tree confirms all 13 expected paths on `main`.
+- Post-upload SHA-256 verification against downloaded bytes: pending.
 
 ## Not included / not claimed
 
@@ -27,4 +28,4 @@ Date: 2026-12-05
 - Simplified Chinese localization of the entire project is not complete.
 - No external replication or prevalence estimate is claimed.
 - No institutional endorsement is implied.
-- Image assets still require upload and public download verification.
+- GitHub path presence does not, by itself, establish successful visual review or cryptographic checksum verification.
