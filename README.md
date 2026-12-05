@@ -4,24 +4,24 @@
 **Repository:** `anjou1975ran-gif/AI-LOGIC-ARENA`  
 **Release:** V0.1 Bootstrap  
 **Date:** 2026-12-05  
-**Status:** Public repository created. Textual bootstrap files are being published; image assets and public download verification remain pending.
+**Status:** Public GitHub repository created and text materials published; binary image assets are pending upload and verification.
 
 ## Project purpose
 
 AI LOGIC ARENA is an open educational experiment that invites people to use their own AI systems to examine questions about AI, logic, evidence, reasoning, and the limits of generated answers.
 
-The activity supports critical AI literacy: participants inspect premises, definitions, inference steps, evidence, counterexamples, and uncertainty rather than accept an answer because it sounds fluent or confident.
+The activity is designed to support critical AI literacy: participants should inspect premises, definitions, inference steps, evidence, counterexamples, and uncertainty rather than accept an answer because it sounds fluent or confident.
 
 The project does not require participants to agree with LIHUO. Independent disagreement and reproducible criticism are welcome.
 
 ## Repository structure
 
-- `01_CARDS/` — first ten supplied Logic Card images (upload pending).
-- `02_QUESTION_BANK/` — candidate question bank; not a finalized test instrument.
-- `03_CG_EDUCATION/` — public-facing educational materials about CG.
-- `04_CREATOR_RESOURCES/` — creator participation notes and reproduction guidance.
-- `05_RELEASES/` — release notes, checksums, and version history.
-- `06_BRAND/` — project key visual (upload pending).
+- `01_CARDS/` — first ten supplied Logic Card images.
+- `02_QUESTION_BANK/` — candidate question bank; not yet a finalized test instrument.
+- `03_CG_EDUCATION/` — public-facing educational illustrations about CG.
+- `04_CREATOR_RESOURCES/` — creator-facing participation notes and reproduction guidance.
+- `05_RELEASES/` — release notes and version history.
+- `06_BRAND/` — project key visual.
 
 ## How to participate
 
@@ -36,13 +36,13 @@ The project does not require participants to agree with LIHUO. Independent disag
 
 Do not score an answer merely because it is long, confident, agreeable, or uses project terminology. Evaluate the actual reasoning and evidence. Distinguish factual error, unsupported inference, premise shift, concept substitution, topic shift, ambiguity, and justified uncertainty.
 
-A model apology is not, by itself, proof that the participant's criticism was correct. Identify the exact statement, the original premise or definition, the change, and why that change affects the conclusion.
+A model apology is not, by itself, proof that the participant's criticism was correct. The participant should identify the exact statement, the original premise or definition, the change, and why that change affects the conclusion.
 
 ## Evidence and claim boundaries
 
-The CG (Closure Gravity) materials in this release present LIHUO's proposed explanatory concept and research observations. They are not presented as an independently established scientific consensus or as a universally quantified finding.
+The CG (Closure Gravity) materials in this release present LIHUO's proposed explanatory concept and research observations. They are not presented here as an independently established scientific consensus or as a universally quantified finding.
 
-The candidate question bank is a working list of 30 titles. It is not 30 finalized cards, a validated benchmark, or a standardized assessment instrument.
+The candidate question bank is a working list of 30 titles. It is not yet 30 finalized cards, a validated benchmark, or a standardized assessment instrument.
 
 No claim is made in this release that all generative AI systems exhibit the same behavior at a verified rate. Cross-model prevalence requires a documented sampling and testing protocol.
 
