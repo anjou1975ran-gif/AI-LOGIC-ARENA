@@ -4,13 +4,13 @@
 **Repository:** `anjou1975ran-gif/AI-LOGIC-ARENA`  
 **Release:** V0.1 Bootstrap  
 **Date:** 2026-12-05  
-**Status:** Public GitHub repository created and text materials published; binary image assets are pending upload and verification.
+**Status:** Public GitHub repository; text materials and all 13 listed image assets are present on `main`.
 
 ## Project purpose
 
 AI LOGIC ARENA is an open educational experiment that invites people to use their own AI systems to examine questions about AI, logic, evidence, reasoning, and the limits of generated answers.
 
-The activity is designed to support critical AI literacy: participants should inspect premises, definitions, inference steps, evidence, counterexamples, and uncertainty rather than accept an answer because it sounds fluent or confident.
+The activity supports critical AI literacy: participants inspect premises, definitions, inference steps, evidence, counterexamples, and uncertainty rather than accept an answer because it sounds fluent or confident.
 
 The project does not require participants to agree with LIHUO. Independent disagreement and reproducible criticism are welcome.
 
@@ -19,8 +19,8 @@ The project does not require participants to agree with LIHUO. Independent disag
 - `01_CARDS/` — first ten supplied Logic Card images.
 - `02_QUESTION_BANK/` — candidate question bank; not yet a finalized test instrument.
 - `03_CG_EDUCATION/` — public-facing educational illustrations about CG.
-- `04_CREATOR_RESOURCES/` — creator-facing participation notes and reproduction guidance.
-- `05_RELEASES/` — release notes and version history.
+- `04_CREATOR_RESOURCES/` — creator participation guidance and outreach research.
+- `05_RELEASES/` — release notes, publication status, upload guidance, and asset checksums.
 - `06_BRAND/` — project key visual.
 
 ## How to participate
@@ -48,7 +48,7 @@ No claim is made in this release that all generative AI systems exhibit the same
 
 ## Languages
 
-The current source materials include Traditional Chinese and English content. Simplified Chinese localization is a planned workstream and must be reviewed before external institutional submission.
+The current source materials include Traditional Chinese and English content. Simplified Chinese localization of the complete project remains in progress and must be reviewed before external institutional submission.
 
 ## Governance
 
@@ -63,4 +63,4 @@ No open-source or content license is assigned in this bootstrap release. Reuse p
 
 ## Current release status
 
-See `05_RELEASES/RELEASE_NOTES_V0.1.md` and `05_RELEASES/PUBLICATION_STATUS.md`.
+All ten Logic Card image files, two CG educational images, and the AI LOGIC ARENA key visual are present in their expected public repository directories on `main`. GitHub directory/tree presence has been checked. Post-upload SHA-256 re-hashing of downloaded image bytes remains pending; see `05_RELEASES/PUBLICATION_STATUS.md` and `05_RELEASES/SHA256SUMS.txt`.
