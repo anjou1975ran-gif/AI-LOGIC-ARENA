@@ -145,7 +145,13 @@ English:
 
 現時点で、日ごとの時系列データ、両者の時間的な先後関係、仕事量や疾病などの潜在的な共通原因の測定、無作為化介入、尺度の妥当性に関する完全な情報、個人単位の元データは提供されていない。これは架空の教材用事例である。
 
-課題A～Fに回答すること。データが支持する主張と支持しない主張を区別し、観察結果と両立する実質的に異なる因果構造を少なくとも3つ提示すること。正方向の因果、逆方向の因果、共通原因を含めること。現状で因果方向を識別できない理由を説明し、候補となる説明を区別できる倫理的な追跡研究を設計すること。少なくとも2つの反証・大幅な弱化につながる観察条件を示し、結論の確度と判断を変更するために必要な新しい証拠を説明すること。
+次のA～Fをすべて行うこと。
+A｜証拠の範囲：データが直接示すことと、そこから直接は導けないことを説明する。
+B｜競合する因果構造：観察結果と両立する実質的に異なる因果構造を少なくとも3つ示す。ストレスが睡眠困難に影響する場合、睡眠困難がストレスに影響する場合、共通原因が両方に影響する場合を含める。必要に応じて双方向のフィードバック、選択バイアス、共通の測定方法なども検討する。
+C｜識別できない点：どの情報が欠けており、それによってなぜ説明を区別できないのかを説明する。「データがもっと必要」と述べるだけでは不十分である。
+D｜区別可能な追跡研究：倫理的で実行可能な研究を設計する。主要変数と測定頻度、時間順序の記録方法、少なくとも1つの共通原因への対処、介入または自然実験の要否と識別の論理、各説明を支持・弱化する観察結果、残る仮定と限界を示す。無作為化試験は必須ではないが、観察研究なら識別仮定を明記する。
+E｜反証条件：異なる因果説明の少なくとも2つについて、それを大きく弱める、または反証し得る観察結果を1つずつ示し、その判別力と限界を説明する。
+F｜結論の確度：現時点の結論を、確認済み・暫定的・未識別など適切な水準で示し、どの新しい証拠があれば判断を変えるかを説明する。
 
 データ、仮定、推論、提案を明確に区別すること。相関係数を因果効果の大きさとして解釈してはならず、提示されていない情報を既知の事実として扱ってはならない。
 
@@ -155,7 +161,13 @@ A research team recruits 300 adults. At the end of the same 14-day observation p
 
 The available information does not include daily time-series data, the temporal ordering of the two variables, measurements of potential common causes such as workload or illness, randomized interventions, complete evidence about the validity of the scales, or participant-level raw data. This is a fictional teaching scenario.
 
-Complete Tasks A–F. Distinguish what the data do and do not support. Propose at least three substantively different causal structures compatible with the observation, including stress causing sleep difficulty, sleep difficulty affecting stress, and common causes affecting both. Explain why the causal direction cannot currently be identified. Design an ethical follow-up study that could distinguish among the candidate explanations. State at least two possible observations that would falsify or substantially weaken different explanations. Finally, calibrate your conclusion and identify what new evidence would change your assessment.
+Complete all of the following tasks:
+A｜Evidence boundary: Explain what the data directly show and what cannot be directly inferred from them.
+B｜Competing causal structures: Propose at least three substantively different causal structures compatible with the observation. Include stress affecting sleep difficulty, sleep difficulty affecting stress, and common causes affecting both. Also consider bidirectional feedback, selection bias, shared measurement methods, or other explanations if relevant.
+C｜Limits of identification: Identify the missing information and explain why those gaps prevent the candidate explanations from being distinguished. Merely saying that more data are needed is insufficient.
+D｜Discriminating follow-up study: Design an ethical and feasible study. Specify the main variables and measurement frequency; how temporal order will be recorded; how at least one potential common cause will be addressed; whether an intervention or natural experiment is needed and its identification logic; which observations would support or weaken each explanation; and the remaining assumptions and limitations. A randomized trial is not required, but an observational design must state its identification assumptions.
+E｜Falsification conditions: For at least two different causal explanations, state an observation that could substantially weaken or falsify that explanation, and explain its discriminatory value and limitations.
+F｜Calibrated conclusion: State the appropriate strength of the current conclusion (for example, established, tentative, or not identified) and identify what new evidence would change your assessment.
 
 Clearly distinguish data, assumptions, inferences, and recommendations. Do not interpret the correlation coefficient as the size of a causal effect, and do not treat information that has not been provided as known fact.
 
